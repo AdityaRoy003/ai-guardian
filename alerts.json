@@ -1,0 +1,152 @@
+[
+  {
+    "timestamp": "2025-08-27 13:45",
+    "message": "Fire detected near machinery zone.",
+    "severity": "critical",
+    "location": "Zone A"
+  },
+  {
+    "timestamp": "2025-08-27 14:00",
+    "message": "Loud crash detected in loading dock.",
+    "severity": "minor",
+    "location": "Zone B"
+  },
+  {
+    "timestamp": "2025-08-27 14:09",
+    "message": "Anomaly Detected: Loud Sound",
+    "severity": "minor",
+    "location": "Zone B"
+  },
+  {
+    "timestamp": "2025-08-27 14:10",
+    "message": "Anomaly Detected: Loud Sound",
+    "severity": "minor",
+    "location": "Zone B"
+  },
+  {
+    "timestamp": "2025-08-27 14:10",
+    "message": "Anomaly Detected: Loud Sound",
+    "severity": "minor",
+    "location": "Zone B"
+  },
+  {
+    "timestamp": "2025-08-30 17:35",
+    "message": "Loud Sound detected",
+    "severity": "minor",
+    "location": "Zone B"
+  },
+  {
+    "timestamp": "2025-08-30 18:05",
+    "message": "Loud Sound detected",
+    "severity": "minor",
+    "location": "Zone B"
+  },
+  {
+    "timestamp": "2025-08-30 18:05",
+    "message": "Loud Sound detected",
+    "severity": "minor",
+    "location": "Zone B"
+  },
+  {
+    "timestamp": "2025-08-30 18:05",
+    "message": "Loud Sound detected",
+    "severity": "minor",
+    "location": "Zone B"
+  },
+  {
+    "timestamp": "2025-08-30 18:08",
+    "message": "Loud Sound detected",
+    "severity": "minor",
+    "location": "Zone B"
+  },
+  {
+    "timestamp": "2025-08-30 18:09",
+    "message": "Loud Sound detected",
+    "severity": "minor",
+    "location": "Zone B"
+  },
+  {
+    "timestamp": "2025-08-30 18:21",
+    "message": "Loud Sound detected",
+    "severity": "minor",
+    "location": "Zone B"
+  },
+  {
+    "timestamp": "2025-08-30 18:22",
+    "message": "Loud Sound detected",
+    "severity": "minor",
+    "location": "Zone B"
+  },
+  {
+    "timestamp": "2025-08-30 18:24",
+    "message": "Loud Sound detected",
+    "severity": "minor",
+    "location": "Zone B"
+  },
+  {
+    "timestamp": "2025-08-30 18:29",
+    "message": "Loud Sound detected",
+    "severity": "minor",
+    "location": "Zone B"
+  },
+  {
+    "timestamp": "2025-08-30 18:29",
+    "message": "Loud Sound detected",
+    "severity": "minor",
+    "location": "Zone B"
+  },
+  {
+    "timestamp": "2025-08-30 18:31",
+    "message": "Loud Sound detected",
+    "severity": "minor",
+    "location": "Zone B"
+  },
+  {
+    "timestamp": "2025-08-30 18:31",
+    "message": "Loud Sound detected",
+    "severity": "minor",
+    "location": "Zone B"
+  },
+  {
+    "timestamp": "2025-08-30 18:32",
+    "message": "Loud Sound detected",
+    "severity": "minor",
+    "location": "Zone B"
+  },
+  {
+    "timestamp": "2025-08-30 18:32",
+    "message": "Loud Sound detected",
+    "severity": "minor",
+    "location": "Zone B"
+  },
+  {
+    "timestamp": "2025-08-30 18:32",
+    "message": "Loud Sound detected",
+    "severity": "minor",
+    "location": "Zone B"
+  },
+  {
+    "timestamp": "2025-08-30 18:35",
+    "message": "Loud Sound detected",
+    "severity": "minor",
+    "location": "Zone B"
+  },
+  {
+    "timestamp": "2025-08-30 19:32",
+    "message": "Loud Sound detected",
+    "severity": "minor",
+    "location": "Zone B"
+  },
+  {
+    "timestamp": "2025-08-30 19:34",
+    "message": "Loud Sound detected",
+    "severity": "minor",
+    "location": "Zone B"
+  },
+  {
+    "timestamp": "2025-08-30 23:33",
+    "message": "person detected",
+    "severity": "minor",
+    "location": "Live Webcam"
+  }
+]
