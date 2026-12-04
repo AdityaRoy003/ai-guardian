@@ -1,54 +1,49 @@
-# 🚨 AI Guardian: Workplace Hazard Detection System
+# 🚨 AI Guardian: 3D Workplace Hazard Detection System
 
-**AI Guardian** is a real-time hazard detection platform built with Streamlit, designed to monitor workplace environments using webcam, audio, and GPS data. It identifies critical threats like fire, knives, gas leaks, and more — and instantly alerts admins via email, wearable devices, and visual overlays.
+**AI Guardian** is a real-time workplace hazard detection platform powered by a **FastAPI** backend and an interactive **3D WebGL Spatial Command UI** (React + Three.js), designed to monitor industrial environments using video, webcam, audio, and GPS telemetry.
 
 ---
 
 ## 🔍 Features
 
-- 🎥 **Webcam-Based Hazard Detection**  
-  Real-time detection of visual threats using computer vision models.
+- 🌐 **Interactive 3D Facility Digital Twin & Logos**  
+  Orbitable Three.js workplace twin with live geofence domes, rotating holographic AI Shield core, threat shockwaves, and custom module emblems.
 
-- 🔊 **Audio Anomaly Detection**  
-  Identifies hazardous sounds like explosions, screams, or alarms.
+- 🎥 **Video & Live Webcam AR HUD**  
+  Browser-native `getUserMedia` live webcam feed with semi-transparent Augmented Reality bounding boxes, recording capture, and MP4 video scanning.
 
-- 🧭 **Augmented Reality Overlay**  
-  Semi-transparent bounding boxes over hazards for immersive feedback.
+- 🔊 **Audio Anomaly Radar**  
+  Real-time acoustic spectrum visualizer and WAV RMS/dB DSP analysis for explosions, screams, and loud machinery impacts.
 
 - 📍 **GPS-Based Geofencing**  
-  Maps user location and triggers alerts when entering high-risk zones.
+  Interactive perimeter checking against configured 100m hazard zones (`Zone A`, `Zone B`) with geodesic distance telemetry.
 
-- ⌚ **Smart Wearable Integration**  
-  Sends MQTT-based alerts to connected devices (e.g., smart bands, helmets).
+- ⌚ **Smart Wearable MQTT Mesh**  
+  Connected smart helmets and bands with live status and one-click hazard vibration dispatch.
 
-- 📈 **Alert Logging & Prioritization**  
-  Logs all alerts with severity scoring and customizable rules.
-
-- 📧 **Email Notifications**  
-  Sends critical alerts to admins with timestamp and location.
+- 📈 **Smart Alert Prioritization & Copilot**  
+  Weighted alert scoring (Severity + Hazard Type + High-Risk Zone), JSON report export, Admin Rules drawer, and Voice-enabled AI Safety Copilot.
 
 - 🧠 **Edge AI Toggle**  
-  Enables lightweight on-device inference using YOLOv5n for low-latency detection.
+  Low-latency on-device inference mode (`YOLOv5n` / `YOLOv8n`).
 
 ---
 
-## 🚀 Deployment
+## 🛠️ Running Locally
 
-### Streamlit Cloud
-
-1. Push this project to a public GitHub repo
-2. Go to [streamlit.io/cloud](https://streamlit.io/cloud)
-3. Click **New App** → Select your repo and `app.py`
-4. Click **Deploy**
-
-> Your app will be live at: `https://yourusername-ai-guardian.streamlit.app`
-
----
-
-## 🛠️ Installation (Local)
+### 1. Start the Backend & 3D Command UI
 
 ```bash
-git clone https://github.com/AdityaRoy003/ai-guardian.git
-cd ai-guardian
 pip install -r requirements.txt
-streamlit run app.py
+python server.py
+```
+
+Then open **http://127.0.0.1:8080** in your browser.
+
+### 2. Frontend Development (Optional)
+
+```bash
+cd frontend
+npm install
+npm run build
+```

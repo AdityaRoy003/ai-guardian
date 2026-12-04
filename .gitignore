@@ -1,0 +1,12 @@
+.venv/
+test-env/
+__pycache__/
+*.pyc
+frontend/node_modules/
+guardian_config.json
+ai_guardian.db
+.auth_secret
+snapshots/
+temp_video.mp4
+temp_audio.wav
+recordings/

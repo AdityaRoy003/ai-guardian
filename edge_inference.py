@@ -1,18 +1,13 @@
-import torch
-import cv2
+from typing import Any, Dict, List
 
-# Load YOLOv5n model (smallest version)
-model = torch.hub.load('ultralytics/yolov5', 'yolov5n', pretrained=True)
+from vision_module import detect_hazards_on_frame, get_model
 
-def detect_on_device(frame):
-    results = model(frame)
-    detections = []
-    for *box, conf, cls in results.xyxy[0]:
-        label = model.names[int(cls)]
-        x1, y1, x2, y2 = map(int, box)
-        detections.append({
-            "label": label,
-            "box": [x1, y1, x2, y2],
-            "confidence": float(conf)
-        })
-    return detections
+
+def get_edge_model(confidence: float = 0.4, iou: float = 0.5):
+    """Lazy-load the lightweight Edge AI model (YOLOv5n / YOLOv8n)."""
+    return get_model(confidence=confidence, iou=iou, edge_mode=True)
+
+
+def detect_on_device(frame: Any, confidence: float = 0.4, iou: float = 0.5) -> List[Dict[str, Any]]:
+    """Run low-latency Edge AI hazard detection on a single frame."""
+    return detect_hazards_on_frame(frame, confidence=confidence, iou=iou, edge_mode=True)

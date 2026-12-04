@@ -17,17 +17,17 @@
       ]
     }
   },
-  "updateContentCommand": "[ -f packages.txt ] && sudo apt update && sudo apt upgrade -y && sudo xargs apt install -y <packages.txt; [ -f requirements.txt ] && pip3 install --user -r requirements.txt; pip3 install --user streamlit; echo '✅ Packages installed and Requirements met'",
+  "updateContentCommand": "[ -f requirements.txt ] && pip3 install --user -r requirements.txt; (cd frontend && npm install && npm run build); echo '✅ Packages installed and 3D UI built'",
   "postAttachCommand": {
-    "server": "streamlit run app.py --server.enableCORS false --server.enableXsrfProtection false"
+    "server": "python3 server.py"
   },
   "portsAttributes": {
-    "8501": {
-      "label": "Application",
+    "8080": {
+      "label": "AI Guardian 3D Command",
       "onAutoForward": "openPreview"
     }
   },
   "forwardPorts": [
-    8501
+    8080
   ]
 }
